@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enterprise AI Implementation: Sequence Support</title>
+<meta name="description" content="Resequence a fictional enterprise AI implementation rollout so support readiness gates each wave, using a before and after table and a gate checklist.">
+<link rel="canonical" href="https://enterprise-ai-implementation.onrender.com/enterprise-ai-implementation/">
+<style>
+:root{color-scheme:light;--text:#17242b;--muted:#42555d;--primary:#134c51;--paper:#fbfcfa;--line:#cbd9d5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--text);font:1.04rem/1.65 system-ui,sans-serif}
+article{max-width:48rem;margin:auto;padding:3rem clamp(1.15rem,4vw,2.7rem)}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2rem,7vw,3.55rem);margin:0 0 .4em}
+h2{font-size:clamp(1.5rem,4vw,2rem);margin:1.6em 0 .45em}
+h1+p{color:var(--muted);font-size:.92em}
+a{color:var(--primary);text-underline-offset:.18em}
+ol,ul{padding-left:1.45em}li{margin-bottom:.55em}
+table{width:100%;border-collapse:collapse;font-size:.92em;margin:1.3em 0}
+th,td{text-align:left;vertical-align:top;padding:.65rem .55rem;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+th{background:#e8f2ed}code,pre{font:0.91rem/1.5 ui-monospace,monospace}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid #8a5516;outline-offset:3px}
+@media(max-width:370px){article{padding-inline:.75rem}th,td{padding:.35rem}}
+</style>
+
+</head>
+<body>
+<main><article>
+<h1>Enterprise AI Implementation: Sequence Support</h1>
+<p>Published by <a href="https://paloren.ai">Paloren</a></p>
+<p>Enterprise AI implementation fails quietly when the model team launches before the people who answer the phone can cope. You will take a fictional rollout plan, find where support arrives late, and rebuild the sequence with gates you can reuse.</p>
+<p>Paloren sets out <a href="https://paloren.ai">its AI delivery services</a> on its website, a useful reference when resequencing an enterprise rollout so support readiness comes before each wave.</p>
+<h2>The plan as first written</h2>
+<p>Everything here is invented. A regional insurer plans to roll out an assistant that drafts replies to policy queries, in three waves across four departments. The programme owner circulated this sequence.</p>
+<pre><code>Wave 1  Claims desk        go live week 4
+Wave 2  Policy servicing   go live week 8
+Wave 3  Complaints team    go live week 12
+Support: service desk briefed "ahead of go live"
+Training: scheduled after each go live</code></pre>
+<p>It reads tidy, which is the problem. Three things are hiding in it. "Ahead of go live" has no date. Training follows launch, so the first fortnight of each wave runs on guesswork. And nothing says what stops a wave from starting.</p>
+<h2>Questions that expose the gap</h2>
+<p>Put each question to a different person, then compare the answers.</p>
+<ol>
+<li>Ask the service desk lead what they would do if a claims handler reported a wrong draft on day two. Can they name the person who can switch the assistant off for that desk?</li>
+<li>Ask the claims team lead where a handler logs a bad draft, and who reads that log.</li>
+<li>Ask the programme owner what evidence would delay wave 2.</li>
+</ol>
+<p>If the three answers do not match, the plan has a support gap, even if each person sounds confident.</p>
+<h2>The plan after</h2>
+<p>Rebuild each wave around what must be true before it starts. The table keeps the same three waves but moves support in front of them.</p>
+<table>
+<thead>
+<tr><th>Wave</th><th>Support must show first</th><th>Training done</th><th>Who can pause it</th><th>Evidence kept</th></tr>
+</thead>
+<tbody>
+<tr><td>1 Claims desk</td><td>Desk lead has handled two rehearsed bad drafts</td><td>Week 3, before launch</td><td>Service desk lead</td><td>Rehearsal log with both outcomes</td></tr>
+<tr><td>2 Policy servicing</td><td>Wave 1 log reviewed, open issues named</td><td>Week 7</td><td>Service desk lead</td><td>Reviewed log, issue list</td></tr>
+<tr><td>3 Complaints team</td><td>Escalation route tested with a complaint sample</td><td>Week 11</td><td>Programme owner</td><td>Test record, sign-off note</td></tr>
+</tbody>
+</table>
+<p>Notice what changed. The go live weeks are untouched, so the business keeps its dates. What moved is the order of proof. Support evidence now sits before each launch rather than being promised alongside it.</p>
+<h2>A gate checklist you can reuse</h2>
+<p>Copy this list into your own readiness board. Each item has a pass condition written as a full sentence, so two reviewers reach the same verdict.</p>
+<ul>
+<li><strong>Named responder.</strong> Pass: the service desk can state, without looking it up, who may pause the assistant for this wave.</li>
+<li><strong>Rehearsed failure.</strong> Pass: the desk has worked one planted bad draft from first report to closure, and the log shows each step.</li>
+<li><strong>Record location.</strong> Pass: a handler can say where a bad draft is logged and a reviewer can open that record in under two minutes.</li>
+<li><strong>Trained before launch.</strong> Pass: every user in the wave completed the walkthrough before the first live day.</li>
+<li><strong>Open issues visible.</strong> Pass: any unresolved issue from the previous wave appears on the board with an owner.</li>
+</ul>
+<p>If any line fails, the wave moves, not the evidence standard.</p>
+<h2>Second run, different wording</h2>
+<p>To check the plan holds up, hand it to a second reviewer along with a differently worded case: a complaints handler reports that the assistant quoted a policy clause that was withdrawn last month. Ask them to trace who is told, who can pause the complaints desk, and where the evidence lands. They should reach the same answers from the table without asking the programme owner. If they hesitate on any column, that column needs a sharper entry.</p>
+<h2>What to keep</h2>
+<p>Keep the before and after versions side by side. The difference between them is the argument for the sequence: it shows the sponsor that support readiness was a scheduling decision and not an afterthought.</p>
+<h2>About Paloren</h2>
+<p>Paloren works on AI integration, agents and rollout. Browse the <a href="https://paloren.ai">publisher homepage</a>.</p>
+</article></main>
+</body>
+</html>
