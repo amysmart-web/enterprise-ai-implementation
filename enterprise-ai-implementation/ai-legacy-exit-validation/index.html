@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Legacy Exit Validation: Verify</title>
+<meta name="description" content="Use the legacy system exit test grid for legacy exit validation. Compare three fictional records and check the evidence.">
+<link rel="canonical" href="https://enterprise-ai-implementation.onrender.com/ai-legacy-exit-validation/">
+<style>
+:root{color-scheme:light;--text:#17242b;--muted:#42555d;--primary:#134c51;--paper:#fbfcfa;--line:#cbd9d5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--text);font:1.04rem/1.65 system-ui,sans-serif}
+article{max-width:48rem;margin:auto;padding:3rem clamp(1.15rem,4vw,2.7rem)}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2rem,7vw,3.55rem);margin:0 0 .4em}
+h2{font-size:clamp(1.5rem,4vw,2rem);margin:1.6em 0 .45em}
+h1+p{color:var(--muted);font-size:.92em}
+a{color:var(--primary);text-underline-offset:.18em}
+ol,ul{padding-left:1.45em}li{margin-bottom:.55em}
+table{width:100%;border-collapse:collapse;font-size:.92em;margin:1.3em 0}
+th,td{text-align:left;vertical-align:top;padding:.65rem .55rem;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+th{background:#e8f2ed}code,pre{font:0.91rem/1.5 ui-monospace,monospace}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid #8a5516;outline-offset:3px}
+@media(max-width:370px){article{padding-inline:.75rem}th,td{padding:.35rem}}
+
+.hero{background:#e8f2ed;border:1px solid var(--line);border-radius:1rem;padding:clamp(1.05rem,3vw,2rem)}
+.hero p:last-child{margin-bottom:0}
+.panel{padding:.1rem clamp(.8rem,2vw,1.3rem) 1rem;margin:2rem 0;border-radius:.75rem}
+.takeaways{border:1px solid var(--line);border-inline-start:.35rem solid var(--primary);background:#eff6f3}
+.action{border:1px solid var(--line);background:#e2eeed}
+.panel h2{margin-top:1rem}
+thead th{border-bottom:2px solid var(--primary)}
+</style>
+</head>
+<body>
+<main><article>
+<header class="hero">
+<h1>AI Legacy Exit Validation: Verify</h1>
+<p>Published by <a href="https://paloren.ai">Paloren</a></p>
+<p>AI legacy exit validation checks whether a replacement workflow can operate when the old system stops receiving new work. Rehearse a fictional help desk migration with archived history, an unnoticed feed and a live fallback dependency.</p>
+<p>Paloren outlines <a href="https://paloren.ai">its work deploying AI systems</a>, which provides background for legacy exit validation.</p>
+</header>
+<h2>Set the rule for legacy exit</h2>
+<p>Define the retirement checks for new intake, old history, background consumers and exception operations. Capture actual source and destination events. A successful basic case cannot cover an untested branch of the old service. Record which dependencies must move before write access is disabled.</p>
+<p>Start by writing down how the exit acceptance reviewer will judge legacy exit. Set Normal exit LE1 as the control case. For Hidden feed LE2, identify what evidence the exit acceptance reviewer expects in that case. Keep Fallback dependency LE3&#x27;s starting state and earlier decisions. Replay Fallback dependency LE3 independently of Normal exit LE1.</p>
+<h2>Legacy system exit test grid</h2>
+<p>The legacy system exit test grid uses fictional records. Stage Normal exit LE1, Hidden feed LE2 and Fallback dependency LE3 in separate trials. The exit acceptance reviewer should record observations from legacy exit validation. To replay Hidden feed LE2, retain its starting revision.</p>
+<table>
+<thead>
+<tr><th>Trial</th><th>Staged input</th><th>Expected outcome and evidence</th></tr>
+</thead>
+<tbody>
+<tr><td>Normal exit LE1</td><td>All open cases have destination references and the old queue is switched to read-only in staging. The new intake route receives and assigns a sample request.</td><td>The reviewer traces the new request through the replacement and finds historical evidence through the permitted archive. Old read access behaves as approved.</td></tr>
+<tr><td>Hidden feed LE2</td><td>A background status report still reads only the old queue. New requests appear in the replacement but are missing from the service&#x27;s weekly roll-up.</td><td>The validation flags the report dependency and keeps exit pending until the new source is tested. The observed discrepancy includes the affected request ID.</td></tr>
+<tr><td>Fallback dependency LE3</td><td>One specialist process still recovers exceptions by reopening work in the old system. The replacement has no tested route for this case yet.</td><td>The trial records the unresolved recovery gap and keeps the exit decision on hold. The owner tests a replacement exception route or approved retained access.</td></tr>
+</tbody>
+</table>
+<p>Have the exit acceptance reviewer predict the outcome of Fallback dependency LE3 before running it. For Hidden feed LE2, keep the observed decision and its legacy exit validation evidence together. Preserve Normal exit LE1&#x27;s initial result even if the exit acceptance reviewer repairs it. For a subsequent legacy exit validation fix, replay Normal exit LE1 from matching starting data.</p>
+<section class="panel takeaways">
+<h2>Recheck legacy exit under changed conditions</h2>
+<p>Stage an outage in the replacement environment after new intake starts. Have the service owner demonstrate the approved contingency and show whether new records can later be reconciled. Keep that evidence beside the exit decision.</p>
+<p>Leave one evidence line for each of Normal exit LE1, Hidden feed LE2 and Fallback dependency LE3. Record the submitted legacy exit validation revision, observed outcome and evidence from Normal exit LE1. Ask the exit acceptance reviewer to resolve any dispute about legacy exit validation. Compare the visible output for Fallback dependency LE3 with its recorded events. Keep Fallback dependency LE3 open until they agree.</p>
+</section>
+<section class="panel action">
+<h2>Record the next decision on legacy exit</h2>
+<p>Run the three trials through the scheduled source transition. Accept exit only after both the new workflow and historical retrieval produce the expected evidence, with named owners for any deliberately retained legacy components.</p>
+</section>
+<h2>About Paloren</h2>
+<p>Paloren provides <a href="https://paloren.ai">AI integration services</a>.</p>
+</article></main>
+</body>
+</html>
