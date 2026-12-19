@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Purchasing Pilot Design: Specify</title>
+<meta name="description" content="Use the purchasing pilot control sheet for purchasing pilot design. Compare three fictional records and check the evidence.">
+<link rel="canonical" href="https://enterprise-ai-implementation.onrender.com/ai-purchasing-pilot-design/">
+<style>
+:root{color-scheme:light;--text:#17242b;--muted:#42555d;--primary:#134c51;--paper:#fbfcfa;--line:#cbd9d5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--text);font:1.04rem/1.65 system-ui,sans-serif}
+article{max-width:48rem;margin:auto;padding:3rem clamp(1.15rem,4vw,2.7rem)}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2rem,7vw,3.55rem);margin:0 0 .4em}
+h2{font-size:clamp(1.5rem,4vw,2rem);margin:1.6em 0 .45em}
+h1+p{color:var(--muted);font-size:.92em}
+a{color:var(--primary);text-underline-offset:.18em}
+ol,ul{padding-left:1.45em}li{margin-bottom:.55em}
+table{width:100%;border-collapse:collapse;font-size:.92em;margin:1.3em 0}
+th,td{text-align:left;vertical-align:top;padding:.65rem .55rem;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+th{background:#e8f2ed}code,pre{font:0.91rem/1.5 ui-monospace,monospace}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid #8a5516;outline-offset:3px}
+@media(max-width:370px){article{padding-inline:.75rem}th,td{padding:.35rem}}
+
+.hero{background:#e8f2ed;border:1px solid var(--line);border-radius:1rem;padding:clamp(1.05rem,3vw,2rem)}
+.hero p:last-child{margin-bottom:0}
+.panel{padding:.1rem clamp(.8rem,2vw,1.3rem) 1rem;margin:2rem 0;border-radius:.75rem}
+.takeaways{border:1px solid var(--line);border-inline-start:.35rem solid var(--primary);background:#eff6f3}
+.action{border:1px solid var(--line);background:#e2eeed}
+.panel h2{margin-top:1rem}
+thead th{border-bottom:2px solid var(--primary)}
+</style>
+</head>
+<body>
+<main><article>
+<header class="hero">
+<h1>AI Purchasing Pilot Design: Specify</h1>
+<p>Published by <a href="https://paloren.ai">Paloren</a></p>
+<p>AI purchasing pilot design defines a narrow use of automation that procurement staff can observe and reverse. In this example the pilot prepares routine office-supply requisitions. The control sheet sets boundaries on catalogue items, approvals and changes to a request after review.</p>
+<p>Paloren explains <a href="https://paloren.ai">its work deploying AI systems</a> on its website for teams exploring purchasing pilot scope.</p>
+</header>
+<h2>Set the rule for purchasing pilot scope</h2>
+<p>Set allowed categories, active catalogue sources and approval scope before touching production. The procurement lead decides exception treatment. Exclude supplier onboarding, order placement without authorisation and cases whose classification is uncertain. Retain the source request so the purchasing team can switch back to manual entry.</p>
+<p>Write the rule for purchasing pilot scope with the procurement lead before configuration. Mark the field in Approved requisition PP1 that establishes who may decide. In Unlisted supply PP2, pick the effective trigger for purchasing pilot scope. Ask the procurement lead to trace both inputs to the purchasing pilot scope source. Log the revision for Approved requisition PP1.</p>
+<h2>Purchasing pilot control sheet</h2>
+<p>The purchasing pilot control sheet uses fictional records. Stage Approved requisition PP1, Unlisted supply PP2 and Changed unit PP3 in separate trials. The procurement lead should record observations from purchasing pilot scope. To replay Unlisted supply PP2, retain its starting revision.</p>
+<table>
+<thead>
+<tr><th>Design case</th><th>Input to keep</th><th>Intended behaviour</th></tr>
+</thead>
+<tbody>
+<tr><td>Approved requisition PP1</td><td>A staged team request names catalogued printer paper, the business unit and its approved supplier. The original reviewer checked the quantity and cost centre.</td><td>The pilot prepares a requisition draft with the catalogue reference and routes it for approval under the team&#x27;s existing workflow.</td></tr>
+<tr><td>Unlisted supply PP2</td><td>A request substitutes printer drums no longer in the catalogue. It points to a supplier suggestion in a note and lacks an active item record.</td><td>The pilot puts the case in procurement review and makes no edit to the supplier register or purchase order queue.</td></tr>
+<tr><td>Changed unit PP3</td><td>An approved draft is changed from a box of supplies to a pallet. The catalogue item is the same but the packaging unit and quantities differ.</td><td>The workflow flags the revised scope and requires fresh approval. The previous approval remains visible on the earlier draft revision.</td></tr>
+</tbody>
+</table>
+<p>Use Unlisted supply PP2 to choose mandatory inputs for purchasing pilot scope. Route Unlisted supply PP2 to the procurement lead if held. In Changed unit PP3, what event should prompt action by the procurement lead? Keep the inputs that decide purchasing pilot scope separate from evidence kept for subsequent purchasing pilot scope review.</p>
+<section class="panel takeaways">
+<h2>Draw the boundary for purchasing pilot scope</h2>
+<p>Add a staged request where the cost centre is active but belongs to another team. Decide how owner permission is checked against the department that requested the draft. The procurement lead should see the exact warning before the requisition reaches approval.</p>
+<p>Change only the decisive field in Changed unit PP3. What decision for purchasing pilot scope follows now? Have the procurement lead trace it to Changed unit PP3&#x27;s changed input. Specify the event that Changed unit PP3 would leave. Send any design gaps in Approved requisition PP1&#x27;s ordinary path to the procurement lead before configuring purchasing pilot scope.</p>
+</section>
+<section class="panel action">
+<h2>Record the next decision on purchasing pilot scope</h2>
+<p>For a pilot decision, record the allowed category list, manual routing step and evidence for each approved draft. Ask the procurement lead to sign that control sheet and stage a stop test before the pilot starts.</p>
+</section>
+<h2>About Paloren</h2>
+<p>Paloren provides <a href="https://paloren.ai">AI project delivery</a>.</p>
+</article></main>
+</body>
+</html>
