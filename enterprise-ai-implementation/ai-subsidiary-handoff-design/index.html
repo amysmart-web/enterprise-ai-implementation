@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Subsidiary Handoff Design: Set the Transfer Scope</title>
+<meta name="description" content="Use the Mapped purchase and Unmapped purchase examples to prepare a transfer specification and give the group reporting owner a release decision.">
+<link rel="canonical" href="https://enterprise-ai-implementation.onrender.com/ai-subsidiary-handoff-design/">
+<style>
+:root{color-scheme:light;--text:#17242b;--muted:#42555d;--primary:#134c51;--paper:#fbfcfa;--line:#cbd9d5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--text);font:1.04rem/1.65 system-ui,sans-serif}
+article{max-width:48rem;margin:auto;padding:3rem clamp(1.15rem,4vw,2.7rem)}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2rem,7vw,3.55rem);margin:0 0 .4em}
+h2{font-size:clamp(1.5rem,4vw,2rem);margin:1.6em 0 .45em}
+h1+p{color:var(--muted);font-size:.92em}
+a{color:var(--primary);text-underline-offset:.18em}
+ol,ul{padding-left:1.45em}li{margin-bottom:.55em}
+table{width:100%;border-collapse:collapse;font-size:.92em;margin:1.3em 0}
+th,td{text-align:left;vertical-align:top;padding:.65rem .55rem;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+th{background:#e8f2ed}code,pre{font:0.91rem/1.5 ui-monospace,monospace}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid #8a5516;outline-offset:3px}
+@media(max-width:370px){article{padding-inline:.75rem}th,td{padding:.35rem}}
+
+.hero{background:#e8f2ed;border:1px solid var(--line);border-radius:1rem;padding:clamp(1.05rem,3vw,2rem)}
+.hero p:last-child{margin-bottom:0}
+.panel{padding:.1rem clamp(.8rem,2vw,1.3rem) 1rem;margin:2rem 0;border-radius:.75rem}
+.takeaways{border:1px solid var(--line);border-inline-start:.35rem solid var(--primary);background:#eff6f3}
+.action{border:1px solid var(--line);background:#e2eeed}
+.panel h2{margin-top:1rem}
+thead th{border-bottom:2px solid var(--primary)}
+</style>
+</head>
+<body>
+<main><article>
+<header class="hero">
+<h1>AI Subsidiary Handoff Design: Set the Transfer Scope</h1>
+<p>Published by <a href="https://paloren.ai">Paloren</a></p>
+<p>As part of specification for AI-assisted transfers of purchase records between subsidiaries, the fictional group reporting office faces a concrete decision when the receiving team uses a different supplier identifier for the same source record. The cases Mapped purchase and Unmapped purchase show when the group reporting owner needs to act.</p>
+<p>Paloren’s summary for the group reporting office covers <a href="https://paloren.ai">AI implementation work</a>.</p>
+</header>
+<h2>What evidence does the group reporting owner need?</h2>
+<p>Start with the view that the group reporting owner sees during specification for AI-assisted transfers of purchase records between subsidiaries. Give the operator a signed field map, example intercompany record and exception rules and hold back facilitator notes for the Mapped purchase round. At the debrief on Unmapped purchase, list the visible inputs. Add later Unmapped purchase corrections to a transfer specification under a separate version.</p>
+<p>Assign the group reporting owner the decision on specification for AI-assisted transfers of purchase records between subsidiaries. Let the assistant use a signed field map, example intercompany record and exception rules to prepare a transfer specification. State the group reporting office boundary explicitly. Exclude supplier creation and edits to signed ledgers. Name the reopening trigger for Unmapped purchase. Assign the first decision to the group reporting owner and name who may release Unmapped purchase afterward.</p>
+<h2>Where does Unmapped purchase change the decision?</h2>
+<p>Have the group reporting owner begin at Mapped purchase. Source vendor V81 has destination supplier DS07 in the signed map. Accept the record with both references visible. Give them the separate Unmapped purchase inputs. Source vendor V82 has two proposed destination records. Record the change in a transfer specification and ask the group reporting office to confirm its effect.</p>
+<table>
+<thead>
+<tr><th>Input to the design</th><th>Fictional record</th><th>Required behaviour</th></tr>
+</thead>
+<tbody>
+<tr><td>Mapped purchase</td><td>Source vendor V81 has destination supplier DS07 in the signed map</td><td>Accept the record with both references visible</td></tr>
+<tr><td>Unmapped purchase</td><td>Source vendor V82 has two proposed destination records</td><td>Hold the row for group reporting and prevent either automatic match</td></tr>
+</tbody>
+</table>
+
+<p>If Unmapped purchase stays open, give the group reporting owner a release condition in a transfer specification. Record the group reporting office check-in for Unmapped purchase. Say whether to hold specification for AI-assisted transfers of purchase records between subsidiaries until then.</p>
+<p>Put the version used for Mapped purchase in a transfer specification. Log changes to Unmapped purchase beside its original decision. Ask the group reporting owner to identify the first Unmapped purchase decision before reading later updates.</p>
+<p>On the transfer record, reserve separate columns for source entity and receiving entity. Enter V81 and DS07 as the verified mapping. On V82, leave the destination supplier unset and attach both candidate entries so reporting can resolve the ambiguity.</p>
+<section class="panel takeaways">
+<h2>What the design must specify</h2>
+<ul><li>Have the group reporting owner follow Mapped purchase from a signed field map, example intercompany record and exception rules to a transfer specification. Include the relevant Mapped purchase proof in the reviewer view.</li><li>Step through Unmapped purchase with the group reporting office. Mark the decision on Unmapped purchase for the group reporting owner. Name the role that can clear Unmapped purchase.</li><li>In a transfer specification, include a concrete follow-up for Unmapped purchase. Specify that the handoff receipt carries both entity codes and the mapping version.</li></ul>
+</section>
+<section class="panel action">
+<h2>Put a transfer specification to use</h2>
+<p>Put a transfer specification in front of the group reporting owner. Record the approved version of a transfer specification. For Unmapped purchase, record in a transfer specification what the group reporting owner still needs. Include the group reporting office boundary for the revised route.</p>
+</section>
+<h2>About Paloren</h2>
+<p>Paloren offers <a href="https://paloren.ai">AI implementation services</a>.</p>
+</article></main>
+</body>
+</html>
