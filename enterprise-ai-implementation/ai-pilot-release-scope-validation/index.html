@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Pilot Release Scope Validation: Verify</title>
+<meta name="description" content="Use the pilot release scope test record for pilot release scope validation. Compare three fictional records and check the evidence.">
+<link rel="canonical" href="https://enterprise-ai-implementation.onrender.com/ai-pilot-release-scope-validation/">
+<style>
+:root{color-scheme:light;--text:#17242b;--muted:#42555d;--primary:#134c51;--paper:#fbfcfa;--line:#cbd9d5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--text);font:1.04rem/1.65 system-ui,sans-serif}
+article{max-width:48rem;margin:auto;padding:3rem clamp(1.15rem,4vw,2.7rem)}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2rem,7vw,3.55rem);margin:0 0 .4em}
+h2{font-size:clamp(1.5rem,4vw,2rem);margin:1.6em 0 .45em}
+h1+p{color:var(--muted);font-size:.92em}
+a{color:var(--primary);text-underline-offset:.18em}
+ol,ul{padding-left:1.45em}li{margin-bottom:.55em}
+table{width:100%;border-collapse:collapse;font-size:.92em;margin:1.3em 0}
+th,td{text-align:left;vertical-align:top;padding:.65rem .55rem;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+th{background:#e8f2ed}code,pre{font:0.91rem/1.5 ui-monospace,monospace}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid #8a5516;outline-offset:3px}
+@media(max-width:370px){article{padding-inline:.75rem}th,td{padding:.35rem}}
+
+.hero{background:#e8f2ed;border:1px solid var(--line);border-radius:1rem;padding:clamp(1.05rem,3vw,2rem)}
+.hero p:last-child{margin-bottom:0}
+.panel{padding:.1rem clamp(.8rem,2vw,1.3rem) 1rem;margin:2rem 0;border-radius:.75rem}
+.takeaways{border:1px solid var(--line);border-inline-start:.35rem solid var(--primary);background:#eff6f3}
+.action{border:1px solid var(--line);background:#e2eeed}
+.panel h2{margin-top:1rem}
+thead th{border-bottom:2px solid var(--primary)}
+</style>
+</head>
+<body>
+<main><article>
+<header class="hero">
+<h1>AI Pilot Release Scope Validation: Verify</h1>
+<p>Published by <a href="https://paloren.ai">Paloren</a></p>
+<p>AI pilot release scope validation checks whether access, workflow permissions and monitoring match the pilot that was actually approved. Use a staged release with one allowed group, a tempting inherited grant and an approved extension that takes effect later.</p>
+<p>Paloren describes <a href="https://paloren.ai">its work deploying AI systems</a> online for teams investigating pilot release scope.</p>
+</header>
+<h2>Set the rule for pilot release scope</h2>
+<p>Record approved participants, workflow actions, service window and environment. Compare configuration to the approved release record. Validate conditions with test accounts representing eligible and ineligible users and verify the feature&#x27;s actual output and monitoring scope in each trial.</p>
+<p>Start by writing down how the pilot acceptance owner will judge pilot release scope. Set Approved group PL1 as the control case. For Inherited group PL2, identify what evidence the pilot acceptance owner expects in that case. Keep Future extension PL3&#x27;s starting state and earlier decisions. Replay Future extension PL3 independently of Approved group PL1.</p>
+<h2>Pilot release scope test record</h2>
+<p>The pilot release scope test record uses fictional records. Stage Approved group PL1, Inherited group PL2 and Future extension PL3 in separate trials. The pilot acceptance owner should record observations from pilot release scope. To replay Inherited group PL2, retain its starting revision.</p>
+<table>
+<thead>
+<tr><th>Trial</th><th>Staged input</th><th>Expected outcome and evidence</th></tr>
+</thead>
+<tbody>
+<tr><td>Approved group PL1</td><td>The pilot approval names the scheduling desk on weekdays and permits creation of draft records. The group is present in the test rollout configuration as specified.</td><td>The staged user can create a draft and follow the approved review route. Participants outside the signed group are still held from the new workflow.</td></tr>
+<tr><td>Inherited group PL2</td><td>Another department inherits access from a shared parent role. It can open the same workspace but is absent from the authorisation for the feature.</td><td>The pilot control denies feature activation for that group. The trace records the group match and the absent pilot eligibility condition.</td></tr>
+<tr><td>Future extension PL3</td><td>The business owner extends the pilot to a second site beginning next week. This week its members are already staged in the same access group for training.</td><td>The test keeps today&#x27;s feature use confined to the original site. The approved extension has its own effective window and a distinct monitoring cohort.</td></tr>
+</tbody>
+</table>
+<p>Have the pilot acceptance owner predict the outcome of Future extension PL3 before running it. For Inherited group PL2, keep the observed decision and its pilot release scope evidence together. Preserve Approved group PL1&#x27;s initial result even if the pilot acceptance owner repairs it. For a subsequent pilot release scope fix, replay Approved group PL1 from matching starting data.</p>
+<section class="panel takeaways">
+<h2>Recheck pilot release scope under changed conditions</h2>
+<p>Run a trial with a user who changes groups during the pilot. Review how eligibility is recalculated and what happens to their previously drafted work. Attach the observed result to the corresponding group and approval scope.</p>
+<p>Leave one evidence line for each of Approved group PL1, Inherited group PL2 and Future extension PL3. Record the submitted pilot release scope revision, observed outcome and evidence from Approved group PL1. Ask the pilot acceptance owner to resolve any dispute about pilot release scope. Compare the visible output for Future extension PL3 with its recorded events. Keep Future extension PL3 open until they agree.</p>
+</section>
+<section class="panel action">
+<h2>Record the next decision on pilot release scope</h2>
+<p>Review all cases before allowing the pilot to start. Save evidence for both allowed and denied attempts and require an updated sign-off before expanding release boundaries in a later window.</p>
+</section>
+</article></main>
+</body>
+</html>

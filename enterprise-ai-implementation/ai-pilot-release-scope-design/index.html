@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Pilot Release Scope Design: Bound the Trial</title>
+<meta name="description" content="Use a fictional case and a pilot release scope card to review pilot release scope. Compare expected and observed evidence.">
+<link rel="canonical" href="https://enterprise-ai-implementation.onrender.com/ai-pilot-release-scope-design/">
+<style>
+:root{color-scheme:light;--text:#17242b;--muted:#42555d;--primary:#134c51;--paper:#fbfcfa;--line:#cbd9d5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--text);font:1.04rem/1.65 system-ui,sans-serif}
+article{max-width:48rem;margin:auto;padding:3rem clamp(1.15rem,4vw,2.7rem)}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.15;text-wrap:balance}
+h1{font-size:clamp(2rem,7vw,3.55rem);margin:0 0 .4em}
+h2{font-size:clamp(1.5rem,4vw,2rem);margin:1.6em 0 .45em}
+h1+p{color:var(--muted);font-size:.92em}
+a{color:var(--primary);text-underline-offset:.18em}
+ol,ul{padding-left:1.45em}li{margin-bottom:.55em}
+table{width:100%;border-collapse:collapse;font-size:.92em;margin:1.3em 0}
+th,td{text-align:left;vertical-align:top;padding:.65rem .55rem;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+th{background:#e8f2ed}code,pre{font:0.91rem/1.5 ui-monospace,monospace}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid #8a5516;outline-offset:3px}
+@media(max-width:370px){article{padding-inline:.75rem}th,td{padding:.35rem}}
+
+.hero{background:#e8f2ed;border:1px solid var(--line);border-radius:1rem;padding:clamp(1.05rem,3vw,2rem)}
+.hero p:last-child{margin-bottom:0}
+.panel{padding:.1rem clamp(.8rem,2vw,1.3rem) 1rem;margin:2rem 0;border-radius:.75rem}
+.takeaways{border:1px solid var(--line);border-inline-start:.35rem solid var(--primary);background:#eff6f3}
+.action{border:1px solid var(--line);background:#e2eeed}
+.panel h2{margin-top:1rem}
+thead th{border-bottom:2px solid var(--primary)}
+</style>
+</head>
+<body>
+<main><article>
+<header class="hero">
+<h1>AI Pilot Release Scope Design: Bound the Trial</h1>
+<p>Published by <a href="https://paloren.ai">Paloren</a></p>
+<p>Design a pilot release boundary with explicit users, actions, evidence and a stop owner.</p>
+<p>When reviewing pilot release scope, consider <a href="https://paloren.ai">its AI strategy work</a> from Paloren.</p>
+</header>
+<h2>Prepare the pilot release scope card</h2>
+<p>The pilot release owner owns this specification for an AI draft assistant limited to internal staff. Begin with a blank pilot release scope card. Define the inputs for a team opening a draft-only trial for approved users. Add a decision for a request to enable auto-send during the same pilot in the pilot release scope card. Ask the pilot release owner to mark the exclusions for an AI draft assistant limited to internal staff.</p>
+<p>Write the exclusions in terms of actual user actions and data sources. Include who can end access immediately if the service behaves unexpectedly.</p>
+<p>List allowed actions next to example user roles in the release scope. A reviewer should be able to tell from that list whether moving from draft-only to automatic sending changes the permission boundary. Include the specific rule and action used to stop the pilot if the observed behaviour falls outside it.</p>
+<h2>Compare the two cases</h2>
+<p>For an AI draft assistant limited to internal staff, compare both fictional outcomes in the pilot release scope card. Check what changed for a request to enable auto-send during the same pilot.</p>
+<table>
+<thead>
+<tr><th>Fictional case</th><th>Expected evidence</th><th>Observed evidence</th></tr>
+</thead>
+<tbody>
+<tr><td>A team opening a draft-only trial for approved users</td><td>The release covers listed staff, test inputs and human review before any external use.</td><td>The scope lists one group and draft outputs only, with a reviewer assignment and a dated stop route.</td></tr>
+<tr><td>A request to enable auto-send during the same pilot</td><td>The request is excluded from the current release and recorded for a new decision with separate evidence.</td><td>The release checklist includes an auto-send toggle even though no automatic external action was approved.</td></tr>
+</tbody>
+</table>
+<p>A narrow scope makes the exercise interpretable. Adding a live action changes who is affected and what evidence is necessary.</p>
+<section class="panel takeaways">
+<h2>What the pilot release owner should check</h2>
+<ul>
+<li><strong>Confirm the input.</strong> Show how a team opening a draft-only trial for approved users reached the pilot release owner. In the pilot release scope card, attach the initial record for an AI draft assistant limited to internal staff.</li>
+<li><strong>Identify the trigger.</strong> For a request to enable auto-send during the same pilot, mark what changed in the pilot release scope card. Have the pilot release owner verify the trigger against an AI draft assistant limited to internal staff.</li>
+<li><strong>Set the follow-up.</strong> Ask the pilot release owner who will supply an approved scope change and evidence for the proposed external action. Set the next review in the pilot release scope card and record the disposition of a request to enable auto-send during the same pilot beside the evidence.</li>
+</ul>
+<p>Reopen a request to enable auto-send during the same pilot from the pilot release scope card. Before an AI draft assistant limited to internal staff changes, have the pilot release owner retrieve the result for a team opening a draft-only trial for approved users. For the open case, use an approved scope change and evidence for the proposed external action to decide whether a request to enable auto-send during the same pilot needs another replay. Keep the earlier pilot release scope card entry beside its replay. Give the pilot release owner both decisions for an AI draft assistant limited to internal staff.</p>
+<p>The pilot release owner needs an approved scope change and evidence for the proposed external action. Remove the toggle from the current acceptance pack and let the release owner decide whether to assess it separately.</p>
+</section>
+<section class="panel action">
+<h2>Try the next scenario</h2>
+<p>Ask a colleague to read the scope and identify whether three proposed actions are included: drafting, editing and sending. Revise any rule that leaves their answers ambiguous.</p>
+</section>
+<h2>About Paloren</h2>
+<p>Paloren offers <a href="https://paloren.ai">AI strategy and consulting</a>.</p>
+</article></main>
+</body>
+</html>
